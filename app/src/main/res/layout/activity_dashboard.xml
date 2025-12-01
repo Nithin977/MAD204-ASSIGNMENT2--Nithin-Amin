@@ -1,0 +1,29 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:padding="24dp">
+
+    <TextView android:id="@+id/tvWelcome" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:textSize="20sp" app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button android:id="@+id/btnProfile" style="@style/PrimaryButton"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:text="Profile"
+        app:layout_constraintTop_toBottomOf="@id/tvWelcome" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button android:id="@+id/btnCountries" style="@style/PrimaryButton"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:text="Countries"
+        app:layout_constraintTop_toBottomOf="@id/btnProfile" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button android:id="@+id/btnSettings" style="@style/PrimaryButton"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:text="Settings"
+        app:layout_constraintTop_toBottomOf="@id/btnCountries" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button android:id="@+id/btnLogout" style="@style/SecondaryButton"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:text="Logout"
+        app:layout_constraintTop_toBottomOf="@id/btnSettings" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
